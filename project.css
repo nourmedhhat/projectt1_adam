@@ -1,0 +1,70 @@
+.nav1{
+    background-color: rgb(13, 13, 36);
+    text-align: center;
+    padding: 10px;
+}
+li{
+    display: inline-block;
+}
+
+a{
+    color: antiquewhite;
+    text-decoration: none;
+    margin-right: 100px;
+}
+
+.cards{
+    display: inline-block;
+    width: 250px;
+    border: 2px solid gray;
+    padding: 20px;
+    margin: 20px;
+
+    text-align: center;
+    border-radius: 50px;
+
+    background-color: antiquewhite;
+    transition: 1s;
+}
+
+.cards:hover{
+    transform: translateY(-30px);
+}
+
+
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: solid 3px black ;
+}
+
+
+body{
+    text-align: center;
+    background-color: darkkhaki;
+}
+
+
+
+button{
+    background-color: orange;
+    border: 2px solid black;
+    border-radius: 50px;
+    width: 200px;
+}
+
+button:hover{
+    background-color: darkorange;
+    outline: groove 3px whitesmoke;
+    font-weight: bold;
+}
+/* 
+display:inline  هحط العناصر بتاعتي جنب بعض بس في حاجه مش بقدر ااثر علي الطول والعرض 
+
+display:block  هحط العناصر بتاعتي تحت بعض وبقدر اتحكم في الطول والعرض
+
+display:inline-block  هحطهم جنب بعض وهقدراتحكم في الطول والعرض
+
+display:none هتخفي الحاجه دي 
+ */
